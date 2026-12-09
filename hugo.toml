@@ -1,14 +1,18 @@
-baseURL = "https://example.org/"
-languageCode = "ja-jp"
-title = "Material Blog Theme Test"
+baseURL = "https://material-blog-theme-test.pages.dev/"
+languageCode = "ja"
+defaultContentLanguage = "ja"
+title = "Material Blog Theme 検証サイト"
 theme = "material-blog-theme"
 
-[params]
-  description = "Material Blog Theme の動作確認用サイトです。"
-  author = "Theme Test"
-  images = ["images/og-default.png"]
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  page = ["HTML"]
 
-[markup]
-  [markup.goldmark]
-    [markup.goldmark.renderer]
-      unsafe = false
+[params]
+  description = "material-blog-theme の head 構成およびメタデータ出力の検証環境です。"
+  author = "奏音"
+  noindex = true
+  images = ["images/default-ogp.png"]
+
+  [params.social]
+    twitter = ""
