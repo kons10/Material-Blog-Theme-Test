@@ -11,8 +11,10 @@ theme = "material-blog-theme"
 [params]
   description = "material-blog-theme の head 構成およびメタデータ出力の検証環境です。"
   author = "奏音"
-  noindex = true
+  mainSections = ["post"]
   images = ["images/default-ogp.png"]
+  twitterUsername = ""
 
-  [params.social]
-    twitter = ""
+[[params.social]]
+  name = "GitHub"
+  url = "https://github.com/ams-www/material-blog-theme"
