@@ -10,7 +10,7 @@ theme = "material-blog-theme"
 
 [params]
   description = "A validation environment for the head structure and metadata output of material-blog-theme."
-  author = "Kanade"
+  author = "ZòuYīn"
   mainSections = ["post"]
   images = ["images/default-ogp.png"]
   twitterUsername = ""
