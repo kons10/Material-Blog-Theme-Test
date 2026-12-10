@@ -5,7 +5,7 @@ A template for validating [material-blog-theme](https://github.com/ams-www/mater
 ## Requirements
 
 - Git
-- Hugo Extended (the version required by the theme)
+- Hugo (the version required by the theme)
 - GitHub CLI (`gh`) — only when creating the repository
 
 ## What is tested
