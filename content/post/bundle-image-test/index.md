@@ -1,8 +1,8 @@
 ---
-title: "Page Bundle 画像の検証"
+title: "Validating Page Bundle Images"
 date: 2026-12-09T12:20:00+09:00
-description: "記事フォルダ内のローカル画像を OGP や Twitter Card で解決できるか確認する記事です。"
+description: "A post that checks whether local images inside the post folder can be resolved by OGP and Twitter Card."
 image: "cover.webp"
 ---
 
-同階層に `cover.png`（任意のテスト画像）を配置すると、Page Bundle 内の画像パス解決を検証できます。
+Placing `cover.png` (any test image) in the same directory lets you validate image path resolution within a Page Bundle.

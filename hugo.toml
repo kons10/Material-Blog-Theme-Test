@@ -1,7 +1,7 @@
 baseURL = "https://material-blog-theme-test.pages.dev/"
-languageCode = "ja"
-defaultContentLanguage = "ja"
-title = "Material Blog Theme 検証サイト"
+languageCode = "en"
+defaultContentLanguage = "en"
+title = "Material Blog Theme Validation Site"
 theme = "material-blog-theme"
 
 [outputs]
@@ -9,8 +9,8 @@ theme = "material-blog-theme"
   page = ["HTML"]
 
 [params]
-  description = "material-blog-theme の head 構成およびメタデータ出力の検証環境です。"
-  author = "奏音"
+  description = "A validation environment for the head structure and metadata output of material-blog-theme."
+  author = "Kanade"
   mainSections = ["post"]
   images = ["images/default-ogp.png"]
   twitterUsername = ""
