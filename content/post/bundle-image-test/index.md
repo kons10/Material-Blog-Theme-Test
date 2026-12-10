@@ -5,4 +5,4 @@ description: "A post that checks whether local images inside the post folder can
 image: "cover.webp"
 ---
 
-Placing `cover.png` (any test image) in the same directory lets you validate image path resolution within a Page Bundle.
+Placing `cover.webp` (any test image) in the same directory lets you validate image path resolution within a Page Bundle.
