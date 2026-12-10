@@ -18,8 +18,8 @@ die() {
   exit 1
 }
 
-command -v git >/dev/null 2>&1 || die "git が見つかりません。"
-command -v hugo >/dev/null 2>&1 || die "hugo が見つかりません。Hugo Extended をインストールしてください。"
+command -v git >/dev/null 2>&1 || die "git not found."
+command -v hugo >/dev/null 2>&1 || die "hugo not found. Please install Hugo Extended."
 
 printf '%s\n' "== Hugo version =="
 hugo version
@@ -38,11 +38,11 @@ hugo \
   --cleanDestinationDir
 
 printf '\n%s\n' "== Verify generated files =="
-test -s "$TMP_DIR/public/index.html" || die "トップページが生成されませんでした。"
+test -s "$TMP_DIR/public/index.html" || die "The home page was not generated."
 test -s "$TMP_DIR/public/post/test-post/index.html" || {
   # Permalink style may vary; verify at least one generated HTML page.
   find "$TMP_DIR/public" -type f -name '*.html' -print -quit | grep -q . \
-    || die "HTML が生成されませんでした。"
+    || die "No HTML was generated."
 }
 
 printf '\n%s\n' "Build succeeded for ${THEME_NAME}@${THEME_BRANCH}."

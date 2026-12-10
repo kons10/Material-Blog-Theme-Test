@@ -1,51 +1,51 @@
 # Material Blog Theme Test
 
-独立した Hugo サイトで [material-blog-theme](https://github.com/ams-www/material-blog-theme) を検証するためのテンプレートです。
+A template for validating [material-blog-theme](https://github.com/ams-www/material-blog-theme) with a standalone Hugo site.
 
-## 必要なもの
+## Requirements
 
 - Git
-- Hugo Extended（テーマ側が要求するバージョン）
-- GitHub CLI (`gh`) — リポジトリ作成時のみ
+- Hugo Extended (the version required by the theme)
+- GitHub CLI (`gh`) — only when creating the repository
 
-## セットアップ
+## Setup
 
 ```sh
 chmod +x scripts/*.sh
 ./scripts/create-repo.sh
 ```
 
-このスクリプトは `kons10/material-blog-theme-test` を **Public** として作成し、現在のディレクトリを `origin` に push します。GitHub CLI で事前に `gh auth login` してください。
+This script creates `kons10/material-blog-theme-test` as **Public** and pushes the current directory to `origin`. Log in with the GitHub CLI beforehand using `gh auth login`.
 
-既に GitHub 上にリポジトリを作成済みの場合は、通常の `git remote add origin ...` / `git push` で初回 push してください。
+If you have already created the repository on GitHub, perform the initial push with the usual `git remote add origin ...` / `git push`.
 
-## テーマの検証
+## Validating the theme
 
 ```sh
 ./scripts/test-theme.sh
 ```
 
-ブランチを指定する場合：
+To specify a branch:
 
 ```sh
 THEME_BRANCH=feature/head-refactor-20261209 ./scripts/test-theme.sh
 ```
 
-または：
+Or:
 
 ```sh
 ./scripts/test-theme.sh feature/head-refactor-20261209
 ```
 
-スクリプトはテーマを一時ディレクトリに clone し、そこを `themesDir` として Hugo を実行します。テーマ本体を作業ツリーに clone したり、テストサイトのファイルを書き換えたりしません。ビルド成果物も一時ディレクトリに出力し、終了時に削除します。
+The script clones the theme into a temporary directory and runs Hugo with that directory as `themesDir`. It does not clone the theme itself into the working tree, nor does it modify any files of the test site. Build output is also written to a temporary directory and deleted on exit.
 
-## テスト内容
+## What is tested
 
-- ホームページ
-- 記事ページ
+- Home page
+- Post pages
 - description / canonical / robots
 - Open Graph / Twitter Card
 - JSON-LD
-- RSS などの代替出力形式（テーマ側の設定に依存）
+- Alternative output formats such as RSS (depends on the theme's configuration)
 
-テストサイトのコンテンツは意図的に最小限です。必要に応じて `content/` や `hugo.toml` にケースを追加してください。
+The content of the test site is intentionally minimal. Add cases to `content/` or `hugo.toml` as needed.

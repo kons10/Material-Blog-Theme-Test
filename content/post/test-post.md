@@ -1,18 +1,18 @@
 ---
-title: "メタデータ検証用の記事"
+title: "Sample Post for Metadata Validation"
 date: 2026-12-09T10:00:00+09:00
-description: "記事ページの description、OGP、Twitter Card、JSON-LD を確認するためのサンプル記事です。"
-summary: "summary fallback の検証用テキストです。"
+description: "A sample post for checking the post page description, OGP, Twitter Card, and JSON-LD."
+summary: "Test text for validating the summary fallback."
 tags: ["Hugo", "Theme Test"]
-categories: ["開発"]
+categories: ["Development"]
 draft: false
 ---
 
-## テスト記事
+## Test Post
 
-このページは記事単位のメタデータを検証するためのサンプルです。
+This page is a sample for validating per-post metadata.
 
-- ページタイトル
-- description と summary のフォールバック
+- Page title
+- description and summary fallback
 - OGP / Twitter Card
-- Article の構造化データ
+- Article structured data

@@ -1,8 +1,8 @@
 ---
 title: "Material Blog Theme Test"
-description: "テーマのトップページとメタデータを検証するためのページです。"
+description: "A page for validating the theme's top page and metadata."
 ---
 
-これは Material Blog Theme の検証用サイトです。
+This is a validation site for the Material Blog Theme.
 
-トップページの title、description、canonical、Open Graph、Twitter Card、JSON-LD などを確認します。
+It checks the top page title, description, canonical, Open Graph, Twitter Card, JSON-LD, and more.
