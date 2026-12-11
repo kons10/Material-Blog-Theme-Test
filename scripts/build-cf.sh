@@ -2,7 +2,7 @@
 set -euo pipefail
 
 THEME_REPO="https://github.com/ams-www/material-blog-theme.git"
-THEME_BRANCH="${THEME_BRANCH:-feature/head-refactor-20261209}"
+THEME_BRANCH="${THEME_BRANCH:-main}"
 THEME_DIR="themes/material-blog-theme"
 
 echo "=== Hugo version check ==="
