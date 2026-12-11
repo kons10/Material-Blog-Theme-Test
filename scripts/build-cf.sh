@@ -14,7 +14,7 @@ git clone --depth 1 --branch "${THEME_BRANCH}" "${THEME_REPO}" "${THEME_DIR}"
 
 echo "=== Running build for Cloudflare Pages ==="
 if [ -n "${CF_PAGES_URL:-}" ]; then
-  hugo --gc --minify --baseURL "${CF_PAGES_URL}"
+  hugo --gc --baseURL "${CF_PAGES_URL}"
 else
-  hugo --gc --minify
+  hugo --gc
 fi
